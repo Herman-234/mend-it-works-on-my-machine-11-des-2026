@@ -1,6 +1,6 @@
 """Entry for the make.fun bounty "It Works on My Machine: One Line Excuse".
 
-Writes exactly one line (122 characters, within the 1-200 gate) to
+Writes exactly one line (128 characters, within the 1-200 gate) to
 /output/entry.txt: the excuse that comes right after "it works on my
 machine" when it very clearly does not work anywhere else.
 
@@ -15,7 +15,7 @@ lexicographic scoring against the judge brief.
 import os
 
 LINE = (
-    "It works on my machine \u2014 the cache serves Tuesday's build, "
+    "It works on my machine \u2014 the cache still serves Tuesday's build, "
     "and the CEO double-clicked it at 9:03 in front of 40 investors."
 )
 
